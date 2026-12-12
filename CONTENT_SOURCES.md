@@ -22,6 +22,6 @@ The official logo in `public/images/logo-oficial.png` was supplied directly by t
 - Address shown: 25 Howe Ave, Passaic, NJ 07055. Also visible on the Facebook profile and storefront photo.
 - Phone shown: (201) 757-3351. Also visible on the storefront sign.
 
-## Details to confirm
+## Ordering menu
 
-Confirm opening hours, prices, menu availability, and any business details that differ across public sources directly with the restaurant. No prices or hours are asserted on the site.
+The restaurant's linked EpiPay page for 25 Howe Ave was checked on December 12, 2026. Its public menu had 218 rows. The site groups 206 options into 26 families and uses the prices at that time. This is a snapshot. Confirm price and availability with the restaurant. Four DELIVERY entries under desserts and both prices for each of Chilanga, Pierna, Milanesa de Puerco and Pollo Asado tortas are excluded until clarified. Missing dish photographs display Próximamente. Hours are confirmed by phone.
