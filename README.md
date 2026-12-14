@@ -21,3 +21,13 @@ Configure the following as private server environment variables. Never commit ac
 - Exercise Checkout, webhook replay, notification and payout reconciliation in a separate sandbox before going live. Local unit tests use simulated events and no live keys.
 
 No account, customer records, API keys, bank information or payment link is stored in the repository. A client return URL never triggers order fulfillment.
+
+## Recompensas
+
+El portal vive en `/recompensas`. Usa Supabase Auth para iniciar sesión y la base central de TechMonke para consultar puntos y completar la membresía de Las Delicias de Jaimito. La web usa la clave publicable y el acceso del socio se rige por las políticas de Supabase.
+
+Configura `REWARDS_ENABLED=1`, `REWARDS_SITE_ORIGIN`, `REWARDS_SUPABASE_URL` y `REWARDS_SUPABASE_PUBLISHABLE_KEY` en el entorno de pruebas de Vercel. Usa `REWARDS_SIGNUP_ENABLED=1` cuando el proyecto tenga la confirmación por correo habilitada, un remitente SMTP y la URL exacta `/recompensas/confirmar` autorizada como destino del enlace. En la base de recompensas, habilita la inscripción del negocio `delicias-jaimito` al abrir el programa.
+
+Producción usa el origen `https://www.deliciasdejaimito.net` y `REWARDS_PRODUCTION_SUPABASE_URL` para seleccionar un proyecto de Supabase aparte del entorno de pruebas. Comprueba el registro con una cuenta de prueba, abre el enlace en el mismo navegador, completa la membresía y comprueba el saldo antes de publicar.
+
+Ejecuta `node --test tests/rewards.mjs` para verificar el flujo web contra un proveedor simulado. Los pedidos y pagos existentes conservan su flujo. La acreditación automática y el canje en línea necesitan su propia integración del servidor.
